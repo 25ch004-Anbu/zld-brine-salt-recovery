@@ -1,0 +1,33 @@
+[project]
+name = "zld-brine-salt-recovery"
+version = "1.0.0"
+description = "Fractional crystallization mass-balance simulator for Tirupur textile ZLD ternary brine (NaCl-Na2SO4-H2O) contrasting Glauber-salt cooling recovery vs evaporative NaCl crystallization."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Anbuselvan", email = "25ch004-Anbu@users.noreply.github.com" }]
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+zld-brine-salt-recovery = "zld_brine.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/zld_brine"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

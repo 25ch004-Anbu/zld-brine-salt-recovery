@@ -1,0 +1,11 @@
+{
+  "project_id": "J-05",
+  "data_origin": "literature_solubility_table",
+  "at_5C": {
+    "glauber_crystal_kg": 369.63649297622544,
+    "mother_liquor_kg": 630.3635070237746,
+    "na2so4_recovered_kg": 162.9521026143484,
+    "na2so4_recovery_pct": 74.06913755197655,
+    "nacl_remaining_kg": 80.0
+  }
+}
